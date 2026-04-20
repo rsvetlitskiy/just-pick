@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Just Pick 🎲
+
+Can't decide? Let chance decide for you.
+
+A simple, beautiful randomizer to help you choose from any list. Perfect for:
+- 🎬 What movie to watch
+- 🍕 Where to eat
+- 🎁 What gift to buy
+- 📍 Where to go on vacation
+- Anything else you can't decide on!
+
+## Features
+
+✨ **Simple & Fast** - Just type your options and click "Pick One"
+🎯 **Beautiful Animation** - Smooth roulette-style selection
+💾 **Auto-Save** - Your lists are saved in browser localStorage
+🌙 **Dark Mode** - Automatically adapts to your system preferences
+📱 **Responsive** - Works perfectly on mobile and desktop
+
+## Tech Stack
+
+- **Next.js 14** - React framework with App Router
+- **Tailwind CSS** - Utility-first styling
+- **Framer Motion** - Smooth animations
+- **Lucide React** - Beautiful icons
+- **TypeScript** - Type safety
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ installed
+- npm or yarn package manager
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone <your-repo-url>
+cd just-pick
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+## Deploy to Vercel
 
-To learn more about Next.js, take a look at the following resources:
+### Option 1: Vercel CLI (Recommended)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+# Install Vercel CLI
+npm i -g vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# Deploy
+vercel --prod
+```
 
-## Deploy on Vercel
+### Option 2: Vercel Dashboard
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com)
+3. Click "Add New Project"
+4. Import your GitHub repository
+5. Click "Deploy"
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+That's it! 🚀
+
+## How It Works
+
+1. Enter your options (one per line)
+2. Click "Pick One"
+3. Watch the roulette spin
+4. Get your random choice!
+
+## Contributing
+
+Contributions are welcome! Feel free to open issues or submit pull requests.
+
+## License
+
+MIT License - feel free to use this for anything!
+
+---
+
+Made with ❤️ for everyone who hates making decisions.
